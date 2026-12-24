@@ -25,7 +25,7 @@
 ### 联系方式
 
 如有任何隐私相关问题，请通过 GitHub Issues 联系我们：
-https://github.com/georgezlei/taoist-calendar/issues
+https://github.com/georgezlei/daoli-privacy/issues
 
 ---
 
@@ -50,4 +50,4 @@ DaoLi does not use any third-party services, advertising platforms, or analytics
 ### Contact
 
 For any privacy-related questions, please contact us via GitHub Issues:
-https://github.com/georgezlei/taoist-calendar/issues
+https://github.com/georgezlei/daoli-privacy/issues
