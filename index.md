@@ -2,7 +2,7 @@
 
 **道历 (DaoLi) - Taoist Calendar**
 
-最后更新 / Last Updated: 2026-12-31
+最后更新 / Last Updated: 2027-01-01
 
 ## 中文
 
@@ -12,6 +12,7 @@
 
 - 用户 ID：Apple 或 Google 提供的一串标识，用来识别你的账号
 - 卦的内容：卦象、起卦方法与数字、起卦时间与时区、所问之事、你的分析、事后结果
+- 登录所需的记录：登录时间、每天的保存次数，以及 Apple 提供的凭证（加密保存）。只用于登录、防止滥用，以及在你删除账号时撤销授权
 
 我们不收集你的姓名、邮箱、位置、设备标识或使用记录。
 
@@ -53,6 +54,7 @@ You can use DaoLi without signing in. If you do not sign in, all data stays on y
 
 - User ID: an identifier from Apple or Google that identifies your account
 - Chart content: the chart, casting method and numbers, casting time and time zone, your question, your analysis, and the later result
+- Records needed for sign-in: sign-in times, the number of saves per day, and a credential from Apple (stored encrypted). We use them only to sign you in, to prevent abuse, and to revoke the authorization when you delete your account
 
 We do not collect your name, email address, location, device identifiers or usage records.
 
